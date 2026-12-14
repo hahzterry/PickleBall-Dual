@@ -9,6 +9,7 @@
 //   - every touch event also reconciles against `event.touches`: a finger that vanished without a touchend is released
 //   - input.releaseAll() (pause, blur, page hide, orientation change ...) resets everything via input.onReleaseAll
 import { h } from './dom.js';
+import { buzz } from './device.js';
 import { t } from './i18n.js';
 
 export const ZONE_FRAC = 0.45;      // the stick may start anywhere in the left 45 % of the screen
@@ -99,6 +100,7 @@ export function createTouch(root, input) {
 
   function press(shot, id) {
     held[shot] = id;
+    buzz(12);
     btnEls[shot].classList.add('down');
     if (shot === 'drive') { btnEls.drive.classList.add('charging'); input.touchDriveDown(); }
     else { input.touchSwing(shot); const b = btnEls[shot]; b.classList.remove('hit'); void b.offsetWidth; b.classList.add('hit'); }
@@ -175,7 +177,7 @@ export function createTouch(root, input) {
     const ids = new Set(); for (const tt of e.touches) ids.add(tt.identifier);
     if (e.type === 'touchcancel') return;                 // the element handler aborts it properly
     if (stick.id !== null && !ids.has(stick.id)) stickEnd();
-    for (const s of Object.keys(held)) if (!ids.has(held[s])) release(s, false);
+    for (const s of Object.keys(held)) if (!ids.has(held[s])) release(s, true);
   };
   for (const ev of ['touchstart', 'touchmove', 'touchend']) window.addEventListener(ev, reconcile, { capture: true, passive: true });
 

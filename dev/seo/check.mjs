@@ -111,7 +111,7 @@ const sitemapXml = read('sitemap.xml');
   ok('robots.txt points at the sitemap', robots.includes(`Sitemap: ${BASE}sitemap.xml`));
   ok('robots.txt never disallows the whole site or the guide pages', !/^Disallow: \/\s*$/m.test(robots) && !/^Disallow: .*(how-to-play|rules|faq|zh-tw)/m.test(robots));
   const llms = read('llms.txt');
-  ok('llms.txt is markdown: H1, blockquote summary, H2 sections', /^# Pickle Ball Dual/.test(llms) && /^> .+/m.test(llms) && (llms.match(/^## /gm) || []).length >= 3);
+  ok('llms.txt is markdown: H1, blockquote summary, H2 sections', /^# DINKr.pro/.test(llms) && /^> .+/m.test(llms) && (llms.match(/^## /gm) || []).length >= 3);
   const links = [...llms.matchAll(/\]\((https?:[^)]+)\)/g)].map((m) => m[1]);
   let l200 = true; for (const l of links) { if (l.startsWith(BASE)) { const r = await get(l); if (r.status() !== 200) { l200 = false; console.log('  llms link', l, r.status()); } } }
   ok(`llms.txt links (${links.length}) resolve`, l200 && links.some((l) => l.endsWith('how-to-play/')) && links.some((l) => l.endsWith('zh-tw/rules/')));
@@ -244,9 +244,9 @@ async function checkPage(e, { game }) {
   }
   if (game) {
     const g = blocks.find((b) => [].concat(b['@type']).includes('VideoGame')), w = blocks.find((b) => b['@type'] === 'WebSite');
-    ok(`${label}: VideoGame+WebApplication JSON-LD has the required fields`, g && [].concat(g['@type']).includes('WebApplication') && g.name === 'Pickle Ball Dual' && g.url === BASE && g.operatingSystem === 'Any (web browser)' && g.applicationCategory === 'GameApplication' && g.offers && g.offers.price === '0' && JSON.stringify(g.inLanguage) === '["en","zh-Hant"]' && /SinglePlayer/.test(g.playMode) && g.image === BASE + SITE.ogImage && g.author && g.author.url === SITE.author.url && g.publisher && g.publisher.url === SITE.author.url && g.genre && g.gamePlatform && g.description, JSON.stringify(g && Object.keys(g)));
+    ok(`${label}: VideoGame+WebApplication JSON-LD has the required fields`, g && [].concat(g['@type']).includes('WebApplication') && g.name === 'DINKr.pro' && g.url === BASE && g.operatingSystem === 'Any (web browser)' && g.applicationCategory === 'GameApplication' && g.offers && g.offers.price === '0' && JSON.stringify(g.inLanguage) === '["en","zh-Hant"]' && /SinglePlayer/.test(g.playMode) && g.image === BASE + SITE.ogImage && g.author && g.author.url === SITE.author.url && g.publisher && g.publisher.url === SITE.author.url && g.genre && g.gamePlatform && g.description, JSON.stringify(g && Object.keys(g)));
     ok(`${label}: no invented ratings/reviews in JSON-LD`, !/aggregateRating|"review"|ratingValue/.test(d.ld.join('')));
-    ok(`${label}: WebSite JSON-LD`, w && w.url === BASE && w.name === 'Pickle Ball Dual');
+    ok(`${label}: WebSite JSON-LD`, w && w.url === BASE && w.name === 'DINKr.pro');
     ok(`${label}: static <title>/description equal the shared HOME_EN copy`, d.title === HOME_EN.title && d.description === HOME_EN.description);
   } else if (e.id !== 'home') {
     ok(`${label}: BreadcrumbList JSON-LD (Home > page, absolute items)`, blocks.some((b) => b['@type'] === 'BreadcrumbList' && b.itemListElement.length === 2 && b.itemListElement[1].item === e.url && b.itemListElement.every((i, n) => i.position === n + 1 && /^https:/.test(i.item))));
@@ -301,7 +301,7 @@ for (const e of expected) await checkPage(e, { game: e.id === 'home' && e.lang =
 console.log('\n== home page raw HTML / ?lang / 404 ==');
 {
   const raw = read('index.html');
-  ok('index.html: static <h1> + intro + links to the guides + zh-tw link in the raw HTML', /<h1>Pickle Ball Dual/.test(raw) && ['how-to-play/', 'rules/', 'faq/', 'zh-tw/'].every((h) => raw.includes(`href="${h}"`)));
+  ok('index.html: static <h1> + intro + links to the guides + zh-tw link in the raw HTML', /<h1>DINKr.pro/.test(raw) && ['how-to-play/', 'rules/', 'faq/', 'zh-tw/'].every((h) => raw.includes(`href="${h}"`)));
   ok('index.html: <noscript> has the description and the guide links', (() => { const n = raw.match(/<noscript>([\s\S]*?)<\/noscript>/); return n && /free 3D pickleball game/.test(n[1]) && /DUPR/.test(n[1]) && /how-to-play\//.test(n[1]) && /rules\//.test(n[1]) && /faq\//.test(n[1]); })());
   ok('index.html: modulepreload for main modules + three.js, importmap before them', (() => { const i = raw.indexOf('type="importmap"'), m = raw.indexOf('rel="modulepreload"'); return i > 0 && m > i && raw.includes('rel="modulepreload" href="./vendor/three.module.js"') && raw.includes('href="./src/main.js"'); })());
   ok('index.html: <html lang="en">, aria-label on the canvas, module script last', /<html lang="en">/.test(raw) && /<canvas id="game"[^>]*aria-label="[^"]{15,}"/.test(raw) && /<script type="module" src="\.\/src\/main\.js"><\/script>\s*<\/body>/.test(raw));
@@ -336,7 +336,7 @@ console.log('\n== home page raw HTML / ?lang / 404 ==');
       page.on('console', (m) => { if (['error', 'warning'].includes(m.type())) probs.push(m.text()); }); page.on('pageerror', (er) => probs.push(er.message));
       await page.goto(LOCAL_BASE); await page.waitForFunction(() => window.__game && window.__game.sim, null, { timeout: 30000 }); await page.waitForTimeout(500);
       let d1 = await tags(page);
-      ok(`${label} browser: html lang/title/description/og/twitter/apple title/canvas aria/h1 all in ${label === 'zh-TW' ? 'Chinese' : 'English'} at load`, eq(d1, want).length === 0 && /Pickle Ball Dual/.test(d1.h1), eq(d1, want).join(' | '));
+      ok(`${label} browser: html lang/title/description/og/twitter/apple title/canvas aria/h1 all in ${label === 'zh-TW' ? 'Chinese' : 'English'} at load`, eq(d1, want).length === 0 && /DINKr.pro/.test(d1.h1), eq(d1, want).join(' | '));
       await page.locator('.screen[data-screen=main] .segbtn', { hasText: label === 'zh-TW' ? 'English' : '繁體中文' }).click(); await page.waitForTimeout(300);
       d1 = await tags(page);
       ok(`${label} browser: main-menu language toggle updates every tag immediately`, eq(d1, other).length === 0, eq(d1, other).join(' | '));

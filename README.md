@@ -1,12 +1,12 @@
-# Pickle Ball Dual
+# DINKr.pro
 
 A free 3D pickleball game that runs in your browser: singles or doubles against AI opponents at DUPR levels 3.0 to 6.0, with real pickleball rules. No install, no sign-up.
 
-**Play: https://ultralabed.github.io/Pickle-Ball-Dual/**
+**Play: https://dinkr.pro**
 
-![Pickle Ball Dual](og-image.png)
+![DINKr.pro](og-image.png)
 
-Guides (static pages, readable without JavaScript): [How to play](https://ultralabed.github.io/Pickle-Ball-Dual/how-to-play/) · [Rules](https://ultralabed.github.io/Pickle-Ball-Dual/rules/) · [FAQ](https://ultralabed.github.io/Pickle-Ball-Dual/faq/) · [繁體中文](https://ultralabed.github.io/Pickle-Ball-Dual/zh-tw/)
+Guides (static pages, readable without JavaScript): [How to play](https://dinkr.prohow-to-play/) · [Rules](https://dinkr.prorules/) · [FAQ](https://dinkr.profaq/) · [繁體中文](https://dinkr.prozh-tw/)
 
 ## Features
 

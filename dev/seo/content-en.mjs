@@ -19,23 +19,23 @@ export const en = {
     play: 'Play now', switchLabel: '繁體中文', switchLang: 'zh-Hant', switchTitle: '切換為繁體中文',
     toc: 'On this page', crumbs: 'Breadcrumb', related: 'More guides', sr: 'Screen readers',
     ctaTitle: 'Ready to play?',
-    ctaText: 'Pickle Ball Dual is free in your browser: no download, no sign-up. Pick singles or doubles, choose an opponent level and serve.',
-    footer: 'Pickle Ball Dual is a free 3D pickleball game for your browser, made by <a href="https://www.linkedin.com/in/edward-shih-43942786" rel="author">Edward Shih</a> and released under the MIT License. It is not affiliated with USA Pickleball or DUPR.',
+    ctaText: 'DINKr.pro is free in your browser: no download, no sign-up. Pick singles or doubles, choose an opponent level and serve.',
+    footer: 'DINKr.pro is a free 3D pickleball game for your browser, made by <a href="https://www.linkedin.com/in/edward-shih-43942786" rel="author">Edward Shih</a> and released under the MIT License. It is not affiliated with USA Pickleball or DUPR.',
     footerPlay: 'Play the game', footerSource: 'Source on GitHub',
-    homeName: 'Pickle Ball Dual',
+    homeName: 'DINKr.pro',
   },
   pages: {
     how: {
       name: 'How to play',
-      title: 'How to Play Pickle Ball Dual: Controls, Shots, Timing',
-      description: 'Pickle Ball Dual controls and tips: WASD to move, Space/J/K/L for drive, drop, dink and lob, the foot-ring timing colours and DUPR 3.0–6.0 levels.',
-      h1: 'How to Play Pickle Ball Dual: Controls, Shots and Timing',
-      lede: 'Pickle Ball Dual is played with the keyboard on a computer (<kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move, <kbd>Space</kbd> to drive, and <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> for the drop, dink and lob) or with on-screen touch controls on a phone or tablet. This guide covers every control, every shot, the foot-ring timing colours, the game modes and the four DUPR difficulty levels.',
+      title: 'How to Play DINKr.pro: Controls, Shots, Timing',
+      description: 'DINKr.pro controls and tips: WASD to move, Space/J/K/L for drive, drop, dink and lob, the foot-ring timing colours and DUPR 3.0–6.0 levels.',
+      h1: 'How to Play DINKr.pro: Controls, Shots and Timing',
+      lede: 'DINKr.pro is played with the keyboard on a computer (<kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move, <kbd>Space</kbd> to drive, and <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> for the drop, dink and lob) or with on-screen touch controls on a phone or tablet. This guide covers every control, every shot, the foot-ring timing colours, the game modes and the four DUPR difficulty levels.',
       howto: {
-        name: 'How to play Pickle Ball Dual',
-        description: 'Start and win your first match of Pickle Ball Dual, the free 3D pickleball game in your browser.',
+        name: 'How to play DINKr.pro',
+        description: 'Start and win your first match of DINKr.pro, the free 3D pickleball game in your browser.',
         steps: [
-          ['Open the game and press Play', 'Open Pickle Ball Dual in a modern browser such as Chrome or Safari, on a computer, phone or tablet, and press Play on the main menu.'],
+          ['Open the game and press Play', 'Open DINKr.pro in a modern browser such as Chrome or Safari, on a computer, phone or tablet, and press Play on the main menu.'],
           ['Choose mode and scoring', 'Pick Doubles (you and an AI partner against two AI opponents) or Singles, then Traditional scoring (to 11) or Rally scoring (to 15).'],
           ['Choose the opponent level', 'Pick the opponent DUPR level from 3.0 to 6.0 (and your partner\'s level in doubles), choose your paddle hand and graphics quality, then press Start match.'],
           ['Serve', 'When it is your serve, press Space for a fast deep serve (J or K for a soft serve, L for a lob serve). Hold A or D as you serve to aim left or right.'],
@@ -55,7 +55,7 @@ export const en = {
 <li><b>Win the game:</b> move up to the kitchen line, use drops and dinks, and attack high balls with a smash. In traditional scoring the first side to 11 wins by 2; in rally scoring the first to 15 wins by 2.</li>
 </ol>
 
-<h2 id="controls">What are the controls in Pickle Ball Dual?</h2>
+<h2 id="controls">What are the controls in DINKr.pro?</h2>
 <p>Move with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> (or the arrow keys), hit with <kbd>Space</kbd> (drive), <kbd>J</kbd> (drop), <kbd>K</kbd> (dink) and <kbd>L</kbd> (lob), and hold <kbd>A</kbd>/<kbd>D</kbd> (or <kbd>←</kbd>/<kbd>→</kbd>) as you hit to aim left or right. The mouse is used for the menus. On a phone or tablet use the <a href="#touch">touch controls</a> instead.</p>
 <div class="tablewrap"><table>
 <caption class="sr">Keyboard controls</caption>
@@ -114,14 +114,14 @@ export const en = {
 <h3 id="smash">What is a smash?</h3>
 <p>A smash is a steep, very fast overhead shot hit downward at a high ball. You do not need a special key: when you press <kbd>Space</kbd> and the contact point is above about 1.6 m (5 ft 3 in), the drive automatically becomes a smash. Save it for pop-ups near the net.</p>
 <h3 id="atp">What is an ATP shot?</h3>
-<p>An ATP (around the post) is a shot hit around the outside of the net post instead of over the net. It is legal at any height, even below the net, as long as it lands in the opponent's court. In Pickle Ball Dual it happens automatically: if you reach a ball while you are wide outside the sideline near the net (about 3.5 m from the centre line) and a path around the post exists, your shot becomes a low ATP. 6.0 opponents attempt it too.</p>
+<p>An ATP (around the post) is a shot hit around the outside of the net post instead of over the net. It is legal at any height, even below the net, as long as it lands in the opponent's court. In DINKr.pro it happens automatically: if you reach a ball while you are wide outside the sideline near the net (about 3.5 m from the centre line) and a path around the post exists, your shot becomes a low ATP. 6.0 opponents attempt it too.</p>
 
 <h2 id="timing">How does the foot ring show me when to swing?</h2>
 <p>A ring under your player's feet changes colour to tell you when to press a hit key: amber means the ball is coming, green means press now and you will make contact, lime means perfect timing, and red means swinging now would be a fault.</p>
 ${ringTable}
 <p>A yellow circle on the court marks where the ball will land. The paddle meets the ball about 0.17 seconds after you press the key, so press when the ring turns green rather than when the ball is on top of you. Lime gives the steadiest, strongest shot.</p>
 
-<h2 id="modes">What game modes does Pickle Ball Dual have?</h2>
+<h2 id="modes">What game modes does DINKr.pro have?</h2>
 <p>You can play doubles (you and an AI partner against two AI opponents) or singles (you against one AI), with traditional side-out scoring to 11 or rally scoring to 15; both are won by 2. Details of each are on the <a href="{{url:rules}}">rules page</a>.</p>
 <ul>
 <li><b>Doubles or singles:</b> in doubles you also choose your partner's DUPR level.</li>
@@ -135,7 +135,7 @@ ${ringTable}
 <p>Yes. Before each serve an English referee voice calls the score ("four, two, one", or "zero, zero, two" at the start of a doubles game) and the call is also shown on screen. It also announces side outs, second servers, points, faults and game point. You can turn the voice off in Settings.</p>
 
 <h2 id="dupr">What do the DUPR difficulty levels mean?</h2>
-<p>DUPR (Dynamic Universal Pickleball Rating) is a real-world skill rating that runs from about 2.0 to 8.0. Pickle Ball Dual borrows four levels (3.0, 4.0, 5.0 and 6.0) as presets for how strongly the AI plays: a higher level moves faster, reacts sooner, makes fewer errors and plays smarter.</p>
+<p>DUPR (Dynamic Universal Pickleball Rating) is a real-world skill rating that runs from about 2.0 to 8.0. DINKr.pro borrows four levels (3.0, 4.0, 5.0 and 6.0) as presets for how strongly the AI plays: a higher level moves faster, reacts sooner, makes fewer errors and plays smarter.</p>
 <div class="tablewrap"><table>
 <caption class="sr">DUPR difficulty levels</caption>
 <thead><tr><th scope="col">Level</th><th scope="col">Skill</th><th scope="col">How the AI plays</th></tr></thead>
@@ -163,9 +163,9 @@ ${ringTable}
     rules: {
       name: 'Rules',
       title: 'Pickleball Rules: Serve, Two-Bounce, Kitchen, Scoring',
-      description: 'Pickleball rules explained as Pickle Ball Dual plays them: court size, serve, two-bounce rule, kitchen, faults, 0-0-2 doubles scoring, singles and rally scoring.',
-      h1: 'Pickleball Rules as Played in Pickle Ball Dual',
-      lede: 'Pickleball is played on a 20 × 44 ft (6.10 × 13.41 m) court over a 34 to 36 in net. The serve and its return must bounce, and nobody may volley inside the 7 ft (2.13 m) kitchen. This page explains each rule as Pickle Ball Dual implements it and says plainly where the game simplifies the official rules.',
+      description: 'Pickleball rules explained as DINKr.pro plays them: court size, serve, two-bounce rule, kitchen, faults, 0-0-2 doubles scoring, singles and rally scoring.',
+      h1: 'Pickleball Rules as Played in DINKr.pro',
+      lede: 'Pickleball is played on a 20 × 44 ft (6.10 × 13.41 m) court over a 34 to 36 in net. The serve and its return must bounce, and nobody may volley inside the 7 ft (2.13 m) kitchen. This page explains each rule as DINKr.pro implements it and says plainly where the game simplifies the official rules.',
       body: `
 <h2 id="basics">What are the basic rules of pickleball?</h2>
 <p>The server hits an underhand serve diagonally into the opposite service court; the serve and the return must each bounce before anyone volleys; nobody may volley while standing in the kitchen; and in traditional scoring only the serving side scores, with games played to 11 points and won by 2.</p>
@@ -196,12 +196,12 @@ ${ringTable}
 <ul>
 <li>A serve landing on the sideline, baseline or centreline is good. Landing in the kitchen or on the kitchen line is a short serve, and landing in the wrong court is a fault.</li>
 <li>You serve from the right half when your side's score is even and from the left half when it is odd.</li>
-<li>In Pickle Ball Dual press a hit key to serve: <kbd>Space</kbd> is a fast deep serve, <kbd>L</kbd> a lob serve and <kbd>J</kbd> or <kbd>K</kbd> a soft serve. The game does not check the paddle height at contact that the official underhand-serve rule requires.</li>
+<li>In DINKr.pro press a hit key to serve: <kbd>Space</kbd> is a fast deep serve, <kbd>L</kbd> a lob serve and <kbd>J</kbd> or <kbd>K</kbd> a soft serve. The game does not check the paddle height at contact that the official underhand-serve rule requires.</li>
 </ul>
 
 <h2 id="two-bounce">What is the two-bounce rule in pickleball?</h2>
 <p>The two-bounce rule says the ball must bounce once on each side after the serve before anyone may volley it: the receiving side must let the serve bounce, and the serving side must let the return bounce before hitting its third shot. After those two bounces, volleys are allowed.</p>
-<p>It stops the serving team from rushing the net behind a big serve and keeps the opening shots a rally rather than a smash contest. In Pickle Ball Dual, volleying too early is a "Two-bounce violation" fault, the hint line reminds you whenever the rule applies, and the foot ring turns red when swinging would be a fault.</p>
+<p>It stops the serving team from rushing the net behind a big serve and keeps the opening shots a rally rather than a smash contest. In DINKr.pro, volleying too early is a "Two-bounce violation" fault, the hint line reminds you whenever the rule applies, and the foot ring turns red when swinging would be a fault.</p>
 
 <h2 id="kitchen">What is the kitchen (non-volley zone) in pickleball?</h2>
 <p>The kitchen is the 7 ft (2.13 m) zone on each side of the net where you may not volley, meaning hit the ball before it bounces. The kitchen lines belong to the kitchen, so standing on the line counts as standing in it.</p>
@@ -213,7 +213,7 @@ ${ringTable}
 </ul>
 
 <h2 id="faults">What counts as a fault in pickleball?</h2>
-<p>A fault ends the rally and the side that committed it loses the rally. In Pickle Ball Dual the faults are: the ball landing out, the ball hitting the net and not crossing, bouncing twice on your side, volleying against the two-bounce rule, a kitchen violation, the ball hitting a player's body, and serving short or into the wrong court.</p>
+<p>A fault ends the rally and the side that committed it loses the rally. In DINKr.pro the faults are: the ball landing out, the ball hitting the net and not crossing, bouncing twice on your side, volleying against the two-bounce rule, a kitchen violation, the ball hitting a player's body, and serving short or into the wrong court.</p>
 <div class="tablewrap"><table>
 <caption class="sr">Faults in the game</caption>
 <thead><tr><th scope="col">Game call</th><th scope="col">What happened</th></tr></thead>
@@ -248,7 +248,7 @@ ${ringTable}
 <p>In singles there is one server per turn and only the server scores. You serve from the right half when your score is even and from the left half when it is odd, and the call has two numbers: the server's score, then the receiver's. A lost rally by the server is an immediate side out.</p>
 
 <h2 id="rally-scoring">What is rally scoring in pickleball?</h2>
-<p>In rally scoring every rally scores a point for the side that wins it, whether that side served or not. In Pickle Ball Dual rally games go to 15 points and are won by 2.</p>
+<p>In rally scoring every rally scores a point for the side that wins it, whether that side served or not. In DINKr.pro rally games go to 15 points and are won by 2.</p>
 <ul>
 <li>The serving side serves from the right half when its score is even and from the left half when it is odd.</li>
 <li>In doubles the players do not swap halves; the player standing on the correct half serves.</li>
@@ -258,9 +258,9 @@ ${ringTable}
 <p>Official rally-scoring formats vary in the real world (games to 15 or 21 are common), so check your event's rules if you play outside the game.</p>
 
 <h2 id="winning">How many points do you need to win a pickleball game?</h2>
-<p>In traditional scoring a game is played to 11 points and must be won by 2, so 11-9 wins but 11-10 does not and play continues. In Pickle Ball Dual rally scoring is played to 15, also win by 2. Real tournaments sometimes use 15 or 21 points.</p>
+<p>In traditional scoring a game is played to 11 points and must be won by 2, so 11-9 wins but 11-10 does not and play continues. In DINKr.pro rally scoring is played to 15, also win by 2. Real tournaments sometimes use 15 or 21 points.</p>
 
-<h2 id="simplified">Which official rules does Pickle Ball Dual simplify?</h2>
+<h2 id="simplified">Which official rules does DINKr.pro simplify?</h2>
 <p>The game follows the core rules but simplifies a few details to suit a quick game against the AI. If you are learning for real play, remember these differences.</p>
 <ul>
 <li><b>Kitchen momentum:</b> the real rule is about momentum carrying you into the kitchen after a volley; the game uses a 0.6 s window.</li>
@@ -274,29 +274,29 @@ ${ringTable}
 
     faq: {
       name: 'FAQ',
-      title: 'Pickle Ball Dual FAQ: Free, Phone, Mac, Rules, DUPR',
-      description: 'Answers about Pickle Ball Dual: is it free, play on a phone or Mac, the two-bounce rule, 0-0-2, dinks, ATP shots, the kitchen, DUPR levels and scoring.',
-      h1: 'Pickle Ball Dual FAQ',
+      title: 'DINKr.pro FAQ: Free, Phone, Mac, Rules, DUPR',
+      description: 'Answers about DINKr.pro: is it free, play on a phone or Mac, the two-bounce rule, 0-0-2, dinks, ATP shots, the kitchen, DUPR levels and scoring.',
+      h1: 'DINKr.pro FAQ',
       lede: 'Quick answers about the free 3D pickleball game and about pickleball itself. Each answer stands on its own; follow the links for the full guides.',
       faq: [
-        ['What is Pickle Ball Dual?', 'Pickle Ball Dual is a free 3D pickleball game that runs in your web browser. You play singles or doubles against computer-controlled opponents at DUPR levels 3.0 to 6.0, using the real rules of pickleball, with no download and no sign-up.'],
-        ['Can I play pickleball online for free?', 'Yes. Pickle Ball Dual is free to play online in your browser: open the page, press Play and start a match, with no download, account or payment. You play against AI opponents, because there is no online multiplayer.'],
-        ['Does Pickle Ball Dual need a download, plug-in or account?', 'No. It runs as a web page and needs only a recent browser with WebGL: a keyboard on a computer, or the on-screen touch controls on a phone or tablet. Your settings and last match setup are saved in your own browser, not on a server.'],
-        ['How do I play on a Mac?', 'Open Pickle Ball Dual in Safari or Chrome on your Mac, press Play and use the keyboard: W, A, S, D to move, Space to drive, and J, K and L for the drop, dink and lob. If the court does not appear, turn on hardware acceleration in your browser, and choose Low graphics on an older Mac.'],
-        ['Can I play Pickle Ball Dual on my phone or tablet?', 'Yes. Open the page in Safari on an iPhone or iPad or in Chrome on an Android phone or tablet and press Play. The game shows a touch joystick for moving and four buttons (Drive, Drop, Dink and Lob) for the shots, and works in landscape and portrait. Landscape gives the best view, and phones use the Low graphics setting by default to keep it smooth.'],
-        ['Which browsers and devices does it work on?', 'Pickle Ball Dual works in recent Chrome, Safari, Edge and Firefox with WebGL: on desktop with a keyboard, and on iPhone, iPad and Android phones and tablets with touch controls. A very old phone may run best on the Low graphics setting.'],
-        ['Can I play with friends or against other people online?', 'No. Pickle Ball Dual is single-player: in doubles you and an AI partner face two AI opponents, and in singles you face one. It has no online multiplayer and no accounts.'],
+        ['What is DINKr.pro?', 'DINKr.pro is a free 3D pickleball game that runs in your web browser. You play singles or doubles against computer-controlled opponents at DUPR levels 3.0 to 6.0, using the real rules of pickleball, with no download and no sign-up.'],
+        ['Can I play pickleball online for free?', 'Yes. DINKr.pro is free to play online in your browser: open the page, press Play and start a match, with no download, account or payment. You play against AI opponents, because there is no online multiplayer.'],
+        ['Does DINKr.pro need a download, plug-in or account?', 'No. It runs as a web page and needs only a recent browser with WebGL: a keyboard on a computer, or the on-screen touch controls on a phone or tablet. Your settings and last match setup are saved in your own browser, not on a server.'],
+        ['How do I play on a Mac?', 'Open DINKr.pro in Safari or Chrome on your Mac, press Play and use the keyboard: W, A, S, D to move, Space to drive, and J, K and L for the drop, dink and lob. If the court does not appear, turn on hardware acceleration in your browser, and choose Low graphics on an older Mac.'],
+        ['Can I play DINKr.pro on my phone or tablet?', 'Yes. Open the page in Safari on an iPhone or iPad or in Chrome on an Android phone or tablet and press Play. The game shows a touch joystick for moving and four buttons (Drive, Drop, Dink and Lob) for the shots, and works in landscape and portrait. Landscape gives the best view, and phones use the Low graphics setting by default to keep it smooth.'],
+        ['Which browsers and devices does it work on?', 'DINKr.pro works in recent Chrome, Safari, Edge and Firefox with WebGL: on desktop with a keyboard, and on iPhone, iPad and Android phones and tablets with touch controls. A very old phone may run best on the Low graphics setting.'],
+        ['Can I play with friends or against other people online?', 'No. DINKr.pro is single-player: in doubles you and an AI partner face two AI opponents, and in singles you face one. It has no online multiplayer and no accounts.'],
         ['What is the two-bounce rule in pickleball?', 'The two-bounce rule says the serve must bounce on the receiving side and the return must bounce on the serving side before anyone may volley. After those two bounces, players can hit the ball out of the air, except in the kitchen.'],
         ['What does 0-0-2 mean in pickleball?', '0-0-2 is the opening score call in doubles: the serving side has 0, the receiving side has 0, and the server is server number 2. The first serving side gets only one server in its first turn, so it begins as server 2 and loses the serve after its first lost rally.'],
         ['What is the kitchen in pickleball?', 'The kitchen, or non-volley zone, is the 7 ft (2.13 m) area on each side of the net where you may not hit the ball out of the air. You may stand in it, and you may hit a ball that has bounced there. Its lines count as part of the kitchen.'],
         ['What is a dink in pickleball?', 'A dink is a soft, low shot that lands in the opponent\'s kitchen so they cannot attack it. Players trade dinks from the kitchen line until someone pops up a high ball to smash. In the game you dink with the K key.'],
-        ['What is an ATP shot in pickleball?', 'An ATP, or around-the-post shot, is hit around the outside of the net post instead of over the net, so it may pass below net height. It is legal if it lands in the opponent\'s court. In Pickle Ball Dual it happens automatically when you reach a wide ball near the net.'],
-        ['What is DUPR?', 'DUPR stands for Dynamic Universal Pickleball Rating, a skill rating for pickleball players that runs from about 2.0 to 8.0. Pickle Ball Dual uses four levels (3.0, 4.0, 5.0 and 6.0) to set how strong the AI plays; it is not an official rating and does not change your real DUPR.'],
+        ['What is an ATP shot in pickleball?', 'An ATP, or around-the-post shot, is hit around the outside of the net post instead of over the net, so it may pass below net height. It is legal if it lands in the opponent\'s court. In DINKr.pro it happens automatically when you reach a wide ball near the net.'],
+        ['What is DUPR?', 'DUPR stands for Dynamic Universal Pickleball Rating, a skill rating for pickleball players that runs from about 2.0 to 8.0. DINKr.pro uses four levels (3.0, 4.0, 5.0 and 6.0) to set how strong the AI plays; it is not an official rating and does not change your real DUPR.'],
         ['Which DUPR level should I choose?', 'Start at 3.0 to learn the controls: that AI is slow and makes many errors. Move up to 4.0 when you win comfortably, and try 5.0 and 6.0 when you want fast, patient opponents that attack high balls and rarely make errors.'],
         ['What is the difference between traditional and rally scoring?', 'In traditional (side-out) scoring only the serving side can score and games go to 11, win by 2, with two servers per turn in doubles. In rally scoring every rally gives a point to its winner and the game here goes to 15, win by 2.'],
-        ['Does Pickle Ball Dual follow the real pickleball rules?', 'Mostly. It implements the diagonal serve, the two-bounce rule, the kitchen, the common faults, side-out and rally scoring and the 0-0-2 start. It simplifies a few details: kitchen momentum is a 0.6 second window, and it has no end changes, time-outs or net-touch faults.'],
+        ['Does DINKr.pro follow the real pickleball rules?', 'Mostly. It implements the diagonal serve, the two-bounce rule, the kitchen, the common faults, side-out and rally scoring and the 0-0-2 start. It simplifies a few details: kitchen momentum is a 0.6 second window, and it has no end changes, time-outs or net-touch faults.'],
         ['How do I know when to hit the ball?', 'Watch the ring under your player\'s feet: amber means the ball is coming, green means press a hit key now, lime is perfect timing, and red means swinging now would be a fault. The paddle meets the ball about 0.17 seconds after you press.'],
-        ['Can I play Pickle Ball Dual in Chinese?', 'Yes. The game and these guides are available in English and Traditional Chinese (繁體中文). Switch language from the main menu or Settings. The referee voice is always English.'],
+        ['Can I play DINKr.pro in Chinese?', 'Yes. The game and these guides are available in English and Traditional Chinese (繁體中文). Switch language from the main menu or Settings. The referee voice is always English.'],
       ],
       bodyAfter: `<p class="more">Still stuck? Read the full <a href="{{url:how}}">how-to-play guide</a> or the <a href="{{url:rules}}">pickleball rules</a> as the game plays them.</p>`,
     },
@@ -304,7 +304,7 @@ ${ringTable}
 
   // llms.txt copy
   llms: {
-    summary: 'Pickle Ball Dual is a free 3D pickleball game that runs in a web browser on desktop (keyboard) and on phones and tablets (touch controls). You play singles or doubles against AI opponents at DUPR levels 3.0, 4.0, 5.0 and 6.0, with real pickleball rules. No install, no sign-up, no online multiplayer.',
+    summary: 'DINKr.pro is a free 3D pickleball game that runs in a web browser on desktop (keyboard) and on phones and tablets (touch controls). You play singles or doubles against AI opponents at DUPR levels 3.0, 4.0, 5.0 and 6.0, with real pickleball rules. No install, no sign-up, no online multiplayer.',
     facts: [
       'Modes: doubles (you plus an AI partner vs two AI opponents) or singles (you vs one AI).',
       'Scoring: traditional side-out scoring to 11 (win by 2, doubles start at 0-0-2, server 1 and server 2) or rally scoring to 15 (win by 2).',

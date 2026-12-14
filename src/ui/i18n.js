@@ -3,14 +3,14 @@
 // the shell translates them at display time with playerName().
 
 const en = {
-  'app.title': 'Pickle Ball Dual',
+  'app.title': 'DINKr.pro',
   'app.sub': '3D PICKLEBALL · VS AI',
   // meta.title / meta.description (en) mirror the static <title> / meta description in index.html (dev/seo/site.mjs HOME_EN)
   'meta.ogLocale': 'en_US', 'meta.ogLocaleAlt': 'zh_TW',
-  'meta.title': 'Pickle Ball Dual — Free 3D Pickleball Game in Your Browser',
-  'meta.description': 'Play Pickle Ball Dual, a free 3D pickleball game in your browser. Singles or doubles vs AI from DUPR 3.0 to 6.0, real rules, no install or sign-up.',
+  'meta.title': 'DINKr.pro — Free 3D Pickleball Game in Your Browser',
+  'meta.description': 'Play DINKr.pro, a free 3D pickleball game in your browser. Singles or doubles vs AI from DUPR 3.0 to 6.0, real rules, no install or sign-up.',
   'app.noWebgl': 'Could not start the 3D view (WebGL). Please use a recent Chrome / Safari with hardware acceleration enabled.',
-  'canvas.aria': 'Pickle Ball Dual: 3D pickleball court. Play with the keyboard or the on-screen touch controls.',
+  'canvas.aria': 'DINKr.pro: 3D pickleball court. Play with the keyboard or the on-screen touch controls.',
   'lang.label': '語言 / Language',
   'lang.toggleAria': 'Language',
 
@@ -18,7 +18,10 @@ const en = {
   'main.guide.aria': 'Guides and rules',
   'main.guide.how': 'How to play', 'main.guide.rules': 'Rules', 'main.guide.faq': 'FAQ',
   'guide.how.href': 'how-to-play/', 'guide.rules.href': 'rules/', 'guide.faq.href': 'faq/',   // relative to index.html; zh-TW points into zh-tw/
-  'main.play': 'Play',
+  'mobile.quick': 'Quick match',
+  'mobile.quickSub': 'Singles · Rookie AI · Rally scoring',
+  'mobile.career': 'LEVEL {level}  ·  {xp} XP  ·  {wins}/{played} wins',
+  'main.play': 'Custom match',
   'main.playSub': 'Choose opponent level and rules',
   'main.help': 'How to play',
   'main.settings': 'Settings',
@@ -172,13 +175,13 @@ const en = {
 };
 
 const zh = {
-  'app.title': 'Pickle Ball Dual',
+  'app.title': 'DINKr.pro',
   'app.sub': '3D 匹克球 · 對戰 AI',
   'meta.ogLocale': 'zh_TW', 'meta.ogLocaleAlt': 'en_US',
-  'meta.title': 'Pickle Ball Dual 匹克球：免費瀏覽器 3D 匹克球遊戲',
+  'meta.title': 'DINKr.pro 匹克球：免費瀏覽器 3D 匹克球遊戲',
   'meta.description': '免費的 3D 匹克球遊戲，開瀏覽器就能玩：單打、雙打對戰 DUPR 3.0 至 6.0 的 AI，採用真實規則，免下載、免註冊。',
   'app.noWebgl': '無法啟動 3D 畫面（WebGL）。請使用最新版 Chrome / Safari 並開啟硬體加速。',
-  'canvas.aria': 'Pickle Ball Dual 匹克球場：用鍵盤或螢幕上的觸控按鈕操作',
+  'canvas.aria': 'DINKr.pro 匹克球場：用鍵盤或螢幕上的觸控按鈕操作',
   'lang.label': '語言 / Language',
   'lang.toggleAria': '語言',
 
@@ -186,7 +189,10 @@ const zh = {
   'main.guide.aria': '遊戲指南與規則',
   'main.guide.how': '操作說明', 'main.guide.rules': '規則', 'main.guide.faq': '常見問題',
   'guide.how.href': 'zh-tw/how-to-play/', 'guide.rules.href': 'zh-tw/rules/', 'guide.faq.href': 'zh-tw/faq/',
-  'main.play': '開始比賽',
+  'mobile.quick': '快速比賽',
+  'mobile.quickSub': '單打 · 初級 AI · 每球得分',
+  'mobile.career': '等級 {level} · {xp} XP · {wins}/{played} 勝',
+  'main.play': '自訂比賽',
   'main.playSub': '設定對手強度與規則',
   'main.help': '操作說明',
   'main.settings': '設定',

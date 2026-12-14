@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Pickle Ball Dual: Free 3D Pickleball",
-  "short_name": "Pickle Ball Dual",
-  "description": "Play Pickle Ball Dual, a free 3D pickleball game in your browser. Singles or doubles vs AI from DUPR 3.0 to 6.0, real rules, no install or sign-up.",
+  "name": "DINKr.pro: Free 3D Pickleball",
+  "short_name": "DINKr.pro",
+  "description": "Play DINKr.pro, a free 3D pickleball game in your browser. Singles or doubles vs AI from DUPR 3.0 to 6.0, real rules, no install or sign-up.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "./",

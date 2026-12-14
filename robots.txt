@@ -1,4 +1,4 @@
-# Pickle Ball Dual: everything public is welcome, including search and AI answer engines.
+# DINKr.pro: everything public is welcome, including search and AI answer engines.
 # Note: crawlers only read /robots.txt at the host root; when the site lives under a sub-path (project pages),
 # keep a copy at the root of the host or rely on the sitemap and the meta robots tags.
 User-agent: GPTBot
@@ -27,4 +27,4 @@ Disallow: /Pickle-Ball-Dual/dev/
 Disallow: /Pickle-Ball-Dual/tests/
 Disallow: /Pickle-Ball-Dual/node_modules/
 
-Sitemap: https://ultralabed.github.io/Pickle-Ball-Dual/sitemap.xml
+Sitemap: https://dinkr.prositemap.xml

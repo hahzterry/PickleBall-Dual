@@ -190,7 +190,7 @@ ${PAGES.map(urlEntry).join('\n')}
 const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended', 'CCBot'];
 const DIS = ['/dev/', '/tests/', '/node_modules/'];
 const disallow = [...new Set([...DIS, ...(BASE_PATH === '/' ? [] : DIS.map((d) => BASE_PATH.replace(/\/$/, '') + d))])];
-write('robots.txt', `# Pickle Ball Dual: everything public is welcome, including search and AI answer engines.
+write('robots.txt', `# DINKr.pro: everything public is welcome, including search and AI answer engines.
 # Note: crawlers only read /robots.txt at the host root; when the site lives under a sub-path (project pages),
 # keep a copy at the root of the host or rely on the sitemap and the meta robots tags.
 ${AI_BOTS.map((b) => `User-agent: ${b}`).join('\n')}
@@ -244,7 +244,7 @@ write('404.html', `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page not found — ${esc(SITE.name)}</title>
-<meta name="description" content="This page does not exist. Go back to Pickle Ball Dual, the free 3D pickleball game in your browser.">
+<meta name="description" content="This page does not exist. Go back to DINKr.pro, the free 3D pickleball game in your browser.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="${SITE.themeColor}">
 <link rel="icon" href="${abs('favicon.svg')}" type="image/svg+xml">
@@ -266,7 +266,7 @@ p{margin:.5em 0;color:#d6e2f3}
 <h1>Out! That page is not on the court.</h1>
 <p>We could not find the page you asked for. It may have moved, or the link may be mistyped.</p>
 <p>找不到這個頁面，可能已經移動或網址輸入有誤。</p>
-<a class="btn" href="${abs('')}">Play Pickle Ball Dual</a>
+<a class="btn" href="${abs('')}">Play DINKr.pro</a>
 <p class="links"><a href="${abs(pathOf('en', 'how'))}">How to play</a><a href="${abs(pathOf('en', 'rules'))}">Rules</a><a href="${abs(pathOf('en', 'faq'))}">FAQ</a><a href="${abs(pathOf('zh', 'home'))}" lang="zh-Hant">繁體中文</a></p>
 </main>
 </body>
@@ -303,7 +303,7 @@ const GAME_LD = {
   '@type': ['VideoGame', 'WebApplication'],
   '@id': `${abs('')}#game`,
   name: SITE.name,
-  alternateName: ['Pickle Ball Dual 匹克球'],
+  alternateName: ['DINKr.pro 匹克球'],
   description: 'A free 3D pickleball game that runs in your web browser. Play singles or doubles against AI opponents at DUPR levels 3.0 to 6.0 with real pickleball rules: two-bounce rule, kitchen, 0-0-2 scoring and rally scoring. No install, no sign-up.',
   url: abs(''),
   image: abs(SITE.ogImage),
@@ -327,7 +327,7 @@ const GAME_LD = {
     'Touch controls for phones and tablets, landscape and portrait',
     'English and Traditional Chinese interface',
   ],
-  softwareHelp: { '@type': 'WebPage', name: 'How to play Pickle Ball Dual', url: abs(pathOf('en', 'how')) },
+  softwareHelp: { '@type': 'WebPage', name: 'How to play DINKr.pro', url: abs(pathOf('en', 'how')) },
   keywords: 'pickleball game, 3D pickleball, free browser game, play pickleball online, DUPR, dink, two-bounce rule',
   author: AUTHOR,
   publisher: AUTHOR,

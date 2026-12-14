@@ -392,3 +392,33 @@ body.touch-ui .shot-toast { bottom: 82px; }
   body.touch-ui .hint { bottom: calc(max(env(safe-area-inset-bottom), 12px) + var(--d) / 2 + var(--R) + var(--s) / 2 + 12px); font-size: 13px; padding: 6px 14px; }
   body.touch-ui .shot-toast { bottom: calc(max(env(safe-area-inset-bottom), 12px) + var(--d) / 2 + var(--R) + var(--s) / 2 + 64px); }
 }
+
+/* Mobile sports edition: safe areas, readable cards and reachable actions. */
+:root { --glass: rgba(8,20,33,.91); --lime:#d7ff42; --lime2:#a9d92b; }
+.main-panel { border-radius:24px; background:linear-gradient(145deg,rgba(13,34,48,.97),rgba(7,15,29,.94)); border-color:rgba(215,255,66,.28); }
+.logo h1 { letter-spacing:-.035em; font-style:italic; text-transform:uppercase; }
+.career-strip { padding:12px; margin:0 0 16px; border:1px solid #526d38; border-radius:12px; color:var(--lime); font-size:12px; font-weight:800; letter-spacing:.035em; background:#142b25; }
+.btn { touch-action:manipulation; letter-spacing:.025em; }
+.btn:focus-visible,.segbtn:focus-visible,.iconbtn:focus-visible { outline:3px solid var(--lime); outline-offset:2px; }
+.panel { max-height:calc(100dvh - 32px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); overscroll-behavior:contain; touch-action:pan-y; }
+.tc-drive { --c:#c6f53e; }
+.tc-drive b,.tc-drive small { color:#142400; text-shadow:none; }
+.tc-idle-ring { border-style:solid; background:rgba(8,20,33,.55); }
+@media (max-width:600px) and (orientation:portrait) {
+ .screen[data-screen="main"] { justify-content:center; align-items:flex-end; padding: max(64px,calc(env(safe-area-inset-top) + 60px)) 12px max(12px,env(safe-area-inset-bottom)); background:linear-gradient(0deg,#07111ee8,transparent 95%); }
+ .main-panel { max-height:calc(100dvh - 82px - env(safe-area-inset-bottom)); }
+ .menu-btns { gap:8px; }
+ .main-panel .menu-btns .btn { min-height:48px; }
+ .main-panel .guide-links { margin-top:8px; }
+ .main-panel .foot { margin-top:8px; }
+ .hud .scoreboard { min-width:0; width:calc(100vw - 184px); }
+ body.touch-ui .hint { max-width:calc(100vw - 24px); }
+}
+@media (max-height:520px) and (orientation:landscape) {
+ .main-panel { max-height:calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+ .career-strip { margin-bottom:8px; padding:6px 10px; }
+ .main-panel .menu-btns .btn { flex-basis:42%; min-height:44px; }
+ .panel .btn-row { bottom:-14px; }
+}
+@media (max-width:360px) { :root { --d:72px; --s:56px; --R:88px; } .logo h1 {font-size:26px;} }
+@media (prefers-reduced-motion:reduce) { .screen.in .panel,.logo-ball,.tc-btn,.tc-btn.full .tc-ring .fill { animation:none!important; } .btn,.tc-btn { transition:none; } }

@@ -1,3 +1,4 @@
+import { recordMatch } from './ui/career.js';
 // Game shell: fixed-timestep loop, input, HUD, menus, audio, voice, replay, debug hook.
 import { createSim, DT, pressOutcome } from './sim/index.js';
 import { predictPath } from './sim/physics.js';
@@ -32,7 +33,7 @@ const settings = loadSettings();
 // language: stored choice, else zh-* browsers get Traditional Chinese and everything else English
 // (a ?lang=en / ?lang=zh-TW link, used by the guide pages' "Play now" buttons, wins over both for this visit)
 const urlLang = (() => { try { const v = new URLSearchParams(location.search).get('lang') || ''; return /^zh/i.test(v) ? 'zh-TW' : /^en/i.test(v) ? 'en' : null; } catch (e) { return null; } })();
-setLang(urlLang || (isLang(settings.lang) ? settings.lang : detectLang()), { silent: true });
+setLang(urlLang || (isLang(settings.lang) ? settings.lang : 'en'), { silent: true });
 applyStatic();
 const canvas = $('#game');
 const hud = createHud($('#hudroot'));
@@ -113,6 +114,7 @@ function setSetting(k, v) {
 const menus = createMenus($('#screens'), {
   click: () => { audio.unlock(); audio.click(); },
   openSetup: () => menus.openSetup(settings),
+  quick: () => startMatch({ ...settings, mode: 'singles', scoring: 'rally', opp: 3 }),
   toMain: () => toMenu(),
   openHelp: (from) => menus.openHelp(from),
   closeHelp: (from) => menus.show(from === 'pause' ? 'pause' : 'main'),
@@ -363,6 +365,7 @@ function onGameOver() {
 function showGameOver() {
   const s = G.sim.state;
   G.mode = 'over'; wake.set(false);
+  recordMatch(s.score.winner === 0);
   input.setEnabled(false); input.releaseAll();
   hud.clearTransient();
   menus.gameOver({ winner: s.score.winner, points: s.score.points.slice(), names: () => [teamLabel(s, 0), teamLabel(s, 1)], stats: G.stats });

@@ -1,3 +1,4 @@
+import { readCareer } from './career.js';
 // Menu screens (main, setup, help, settings, pause, game over). Pure DOM; main.js owns the flow.
 // Every screen is built by a render function so a language change can rebuild the visible text in place.
 import { h } from './dom.js';
@@ -28,6 +29,7 @@ export const CUES = [
 ];
 
 let cb = null;
+function careerText() { const r = readCareer(); return t('mobile.career', { level: 1 + Math.floor(r.xp / 250), xp: r.xp, wins: r.wins, played: r.played }); }
 function seg(options, value, onPick) {
   const wrap = h('div', { class: 'seg' });
   const btns = options.map(([v, label]) => h('button', { class: 'segbtn', type: 'button', 'data-v': String(v), text: label, onClick: (e) => { e.currentTarget.blur(); set(v); onPick(v); if (cb.click) cb.click(); } }));
@@ -64,8 +66,10 @@ export function createMenus(root, cbIn) {
     h('div', { class: 'panel main-panel' },
       h('div', { class: 'logo' }, h('div', { class: 'logo-ball' }), h('h1', {}, t('app.title'), h('small', { text: t('app.sub') }))),
       h('p', { class: 'tag', text: t('main.tag') }),
+      h('div', { class: 'career-strip', text: careerText() }),
       h('div', { class: 'menu-btns' },
-        btn(t('main.play'), 'primary', () => cb.openSetup(), t('main.playSub')),
+        btn(t('mobile.quick'), 'primary', () => cb.quick(), t('mobile.quickSub')),
+        btn(t('main.play'), '', () => cb.openSetup(), t('main.playSub')),
         btn(t('main.help'), '', () => cb.openHelp('main')),
         btn(t('main.settings'), '', () => cb.openSettings('main'))),
       h('nav', { class: 'guide-links', 'aria-label': t('main.guide.aria') },
@@ -191,6 +195,7 @@ export function createMenus(root, cbIn) {
     show(name) {
       for (const k of Object.keys(screens)) screens[k].classList.toggle('hidden', k !== name);
       current = name;
+      if (name === 'main') rebuild('main');
       if (name) { const s = screens[name]; s.classList.remove('in'); void s.offsetWidth; s.classList.add('in'); }
     },
     hide() { api.show(null); },
